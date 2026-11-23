@@ -6,72 +6,81 @@
     <title>Antiquarian Bookstore</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Mea+Culpa&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Style+Script&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Mea+Culpa&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Style+Script&display=swap" rel="stylesheet">
 </head>
 <body>
-
-    <!--HEADER and NAVIGATION, HERO?-->
-    <header>
-        <div class="logo">
-            <h1>Antiquarian Bookstore</h1>
-        </div>
-        
-        <nav>
-            <a href="#catalog">Catalog</a>
-            <a href="#menu">Menu</a>
-            <a href="#about">About Us</a>
-            <a href="#hub">Mystery and Events</a>
-            <a href="#contact">Contact Us</a>
-        </nav>
+    <header class="top">
+        <h1>Antiquarian Bookstore</h1>
+        <p class="tagline">Where coffee and antique meets</p>
     </header>
 
+    <nav class="nav">
+        <a href="#Catalog">CATALOG</a>
+        <a href="#Menu">TEA BREAK</a>
+        <a href="#About">ABOUT US</a>
+        <a href="#Hub">MYSTERY HUB</a>
+        <a href="#Contact">CONTACT US</a>
+    </nav>
     <main>
-
-        <!--hero-->
-
-    <section class="hero">
-        <!-- <img src="images/Antequarian bookstore.png" alt="AntequarianBookstoreLogo"> -->
-        <p class="tagline">Where Books Meeets the Allure of Coffee</p>
-    </section>
-        <!--FEATURES-->
-
-        
-         <!--CATALOG SECTION-->
         <section id="Catalog">
             <h2>Book Catalog</h2>
-            <div class="book-details">
-                <img src="The Old Curiosity Shop and Hard Times\old1.webp" alt="The old Curiosity Shop and Hard Times">
-                <div class="book-text">
-                    <h3>The Old Curiosity Shop & Hard Times (c. 1890)</h3>
-                    <p><strong>Author:</strong> Charles Dickens</p>
-                    <p><strong>Content Overview:</strong> <em>The Old Curiosity Shop</em> follows young Nell Trent and her grandfather in their tragic flight through industrial England, while <em>Hard Times</em> delivers a sharp critique of Utilitarianism and industrial labor in Coketown.</p>
-                    <p><strong>Condition Grade:</strong> Good (Solid text block, minor rubbing along the leather spine)</p>
-                    <p><strong>Price:</strong>₱3,600.00</p>
-                    <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="The Old Curiosity Shop & Hard Times" data-price="3600">Add to Cart</button>
+            <div class="box">
+                <div class="book-details">
+                    <img src="The Old Curiosity Shop and Hard Times\old1.webp" alt="The old Curiosity Shop and Hard Times">
+                    <div class="book-text">
+                        <h3>The Old Curiosity Shop & Hard Times (c. 1890)</h3>
+                        <p><strong>Author:</strong> Charles Dickens</p>
+                        <p><strong>Content Overview:</strong> <em>The Old Curiosity Shop</em> follows young Nell Trent and her grandfather in their tragic flight through industrial England, while <em>Hard Times</em> delivers a sharp critique of Utilitarianism and industrial labor in Coketown.</p>
+                        <p><strong>Condition Grade:</strong> Good (Solid text block, minor rubbing along the leather spine)</p>
+                        <p><strong>Price:</strong>₱3,600.00</p>
+                        <p><strong>Status:</strong> Available for Purchase</p>
+                        <button class="add-btn" data-name="The Old Curiosity Shop & Hard Times" data-price="3600">Add to Cart</button>
+                    </div>
                 </div>
+
+                <div class="book-details">
+                    <img src="images/browning.jpg" alt="Poetical Works of Robert Browning">
+                    <div class="book-text">
+                        <h3>Poetical Works of Robert Browning (1895 Edition)</h3>
+                        <p><strong>Author:</strong> Robert Browning</p>
+                        <p><strong>Content Overview:</strong> Features Browning's celebrated dramatic monologues and psychological poetry, exploring themes of art, religion, and human nature in classic Victorian verse.</p>
+                        <p><strong>Condition Grade:</strong> Good (Pocket-sized Victorian volume published in London)</p>
+                        <p><strong>Price:</strong> ₱1,282.00</p>
+                        <p><strong>Status:</strong> Available for Purchase</p>
+                        <button class="add-btn" data-name="Poetical Works of Robert Browning" data-price="1282">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="book-details">
+                    <img src="images/pride-and-prejudice.jpg" alt="Pride and Prejudice">
+                    <div class="book-text">
+                        <h3>Pride and Prejudice (Regency Edition, 1813)</h3>
+                        <p><strong>Author:</strong> Jane Austen</p>
+                        <p><strong>Content Overview:</strong> Follows the turbulent relationship between Elizabeth Bennet and Fitzwilliam Darcy as they navigate social expectations, pride, and personal misconceptions in Regency-era England.</p>
+                        <p><strong>Condition Grade:</strong> Very Good (Restored calfskin spine, clean internal pages)</p>
+                        <p><strong>Price:</strong> ₱4,200.00</p>
+                        <p><strong>Status:</strong> Available for Purchase</p>
+                        <button class="add-btn" data-name="Pride and Prejudice" data-price="4200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="book-details">
+                    <img src="images/jane-eyre.jpg" alt="Jane Eyre">
+                    <div class="book-text">
+                        <h3>Jane Eyre (First Edition Print, 1847)</h3>
+                        <p><strong>Author:</strong> Charlotte Brontë</p>
+                        <p><strong>Content Overview:</strong> The intense narrative of orphaned governess Jane Eyre, who overcomes a harsh upbringing at Lowood School and falls deeply in love with Mr. Rochester at Thornfield Hall.</p>
+                        <p><strong>Condition Grade:</strong> Good (Moderate shelf wear, secure text block)</p>
+                        <p><strong>Price:</strong> ₱8,500.00</p>
+                        <p><strong>Status:</strong> Currently Borrowed (On-site reading reserve)</p>
+                    </div>
             </div>
 
-            <div class="book-details">
-                 <img src="images/browning.jpg" alt="Poetical Works of Robert Browning">
-                <div class="book-text">
-                    <h3>Poetical Works of Robert Browning (1895 Edition)</h3>
-                    <p><strong>Author:</strong> Robert Browning</p>
-                    <p><strong>Content Overview:</strong> Features Browning's celebrated dramatic monologues and psychological poetry, exploring themes of art, religion, and human nature in classic Victorian verse.</p>
-                    <p><strong>Condition Grade:</strong> Good (Pocket-sized Victorian volume published in London)</p>
-                    <p><strong>Price:</strong> ₱1,282.00</p>
-                    <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="Poetical Works of Robert Browning" data-price="1282">Add to Cart</button>
-                </div>
-            </div>
+            <a href="pages/catalog.html" target="_blank">See More</a>
         </section>
 
-        <!--MENU-->
-
-        
-        <section id="menu">
+        <section id="Menu">
             <h2>Pastries</h2>
             <div class="menu-list" id="pastryList">
                 <div class="menu-item">
@@ -96,6 +105,46 @@
                         <h3>French Tart</h3>
                         <p class="taste">Silky custard in a crumbly shell, topped with fruit.</p>
                         <p class="menu-price">₱140</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/macaroons.jpg" alt="Macaroons">
+                    <div class="menu-text">
+                        <h3>Macaroons</h3>
+                        <p class="taste">Crisp shell, chewy center, delicately sweet.</p>
+                        <p class="menu-price">₱160</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/muffin.jpg" alt="Muffin">
+                    <div class="menu-text">
+                        <h3>Muffin</h3>
+                        <p class="taste">Moist, soft and lightly spiced.</p>
+                        <p class="menu-price">₱85</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/eclair.jpg" alt="Eclair">
+                    <div class="menu-text">
+                        <h3>Eclair</h3>
+                        <p class="taste">Light choux pastry filled with cream, glazed in chocolate.</p>
+                        <p class="menu-price">₱120</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/crepe-cake.jpg" alt="Crepe Cake">
+                    <div class="menu-text">
+                        <h3>Crepe Cake</h3>
+                        <p class="taste">Many thin layers with light cream, delicate and not too sweet.</p>
+                        <p class="menu-price">₱175</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/tiramisu.jpg" alt="Tiramisu Cake">
+                    <div class="menu-text">
+                        <h3>Tiramisu Cake</h3>
+                        <p class="taste">Coffee-soaked layers with mascarpone and cocoa.</p>
+                        <p class="menu-price">₱185</p>
                     </div>
                 </div>
             </div>
@@ -126,24 +175,52 @@
                         <p class="menu-price">₱150</p>
                     </div>
                 </div>
+                <div class="menu-item">
+                    <img src="images/cappuccino.jpg" alt="Cappuccino">
+                    <div class="menu-text">
+                        <h3>Cappuccino</h3>
+                        <p class="taste">Balanced espresso with a thick, velvety foam.</p>
+                        <p class="menu-price">₱135</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/hot-chocolate.jpg" alt="Hot Chocolate">
+                    <div class="menu-text">
+                        <h3>Hot Chocolate</h3>
+                        <p class="taste">Deep cocoa, creamy and sweet.</p>
+                        <p class="menu-price">₱120</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/hazelnut-cold-coffee.jpg" alt="Hazelnut Cold Coffee">
+                    <div class="menu-text">
+                        <h3>Hazelnut Cold Coffee</h3>
+                        <p class="taste">Nutty, refreshing and mildly sweet.</p>
+                        <p class="menu-price">₱145</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/cold-coffee-float.jpg" alt="Cold Coffee Float">
+                    <div class="menu-text">
+                        <h3>Cold Coffee Float</h3>
+                        <p class="taste">Iced coffee topped with ice cream, sweet and creamy.</p>
+                        <p class="menu-price">₱165</p>
+                    </div>
+                </div>
             </div>
         </section>
-        
-        <!--ABOUT US-->
 
-        <section id="about">
+        <section id="About">
             <h2>About Us</h2>
-            <p>
-                The Antiquarian Bookstore was built to bridge books and pastries together. <br>
+            <div class="abt">
+            <p>The Antiquarin Bookstore was built to bridge books and pastries together. <br>
                 Providing students, workers, lounge seekers alike a place to rest <br>
                 whilst providing refreshments and books to escape from their troubles for a while. <br>
                 The idea was made when a group of friends roamed the entire campus for a place to stay and <br>
                 despite the campus' enormous size we couldn't find a place where we can borrow books, <br>
                 eat and drink at the same time. Then the idea of the antiquarian store came to life.</p>
-            </p>
+            </div>
         </section>
-
-        <!--MYSTERY AND EVENTS-->
 
         <section id="Hub">
             <h2>Literary and Mystery Hub</h2>
@@ -163,13 +240,65 @@
                 </div>
         </section>
 
-    </main>
+        <section id="Contact">
+             <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p><strong>Phone:</strong> 0965-4481-133</a></p>
+                    <p><strong>Email:</strong> antiquarianbookstore@gmail.com</a></p>
+                    <p><strong>Message:</strong> message us directly using the form.</p>
+                    <p>Send general inquiries, ask us to source a specific book, or request bulk catering and pastry orders for local events.</p>
+                </div>
 
-    <footer>
-        <p><strong>Phone:</strong> 0965-4481-133</a></p>
-        <p><strong>Email:</strong> antiquarianbookstore@gmail.com</a></p>
-        <p>Antiquarian Bookstore, 2025</p>
-        <p>Made by Precious Marie D. Tejada</p>
+                <form id="contactForm" class="contact-form">
+                    <label>
+                        Name: <input type="text" id="cName">
+                    </label>
+                    <label>
+                        Email: <input type="email" id="cEmail">
+                    </label>
+                       <p>I'm writing about: </p> 
+                        <select id="cType">
+                            <option>General inquiry</option>
+                            <option>Book sourcing request</option>
+                            <option>Trade-in or donation</option>
+                        </select>
+                    <p>Message</p>
+                        <textarea id="cMsg" rows="5"></textarea>
+                    </label>
+                    <button type="submit" class="add-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="Pay">
+            <h2>Your Cart and Payment</h2>
+            <div class="info-card">
+                <ul id="cartList"></ul>
+                <p class="total">Total: <strong id="cartTotal">₱0.00</strong></p>
+
+                <h3>Choose a payment method</h3>
+                <label><input type="radio" name="payMethod" value="GCash" checked> GCash</label>
+                <label><input type="radio" name="payMethod" value="Credit Card"> Credit Card</label>
+ 
+                <label>Full name
+                    <input type="text" id="payName" placeholder="Your name">
+                </label>
+                <label>Mobile number
+                    <input type="text" id="payPhone" placeholder="09XX-XXX-XXXX">
+                </label>
+                <label id="cardRow">Card number
+                    <input type="text" id="payCard" placeholder="1234 5678 9012 3456">
+                </label>
+ 
+                <button type="button" id="add" class="add-btn">Pay Now</button>
+            </div>
+        </section>
+    </main>
+ 
+    <footer class="footer">
+        <p>2026 Antiquarian Bookstore</p>
     </footer>
+    </main>
 </body>
 </html>
