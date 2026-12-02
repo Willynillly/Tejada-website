@@ -13,21 +13,37 @@ body{
     color: gold;
     text-align: center;
     border-bottom: 2px solid gold;
-    ;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 20px;
+}
+
+.logo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+    object-fit: cover;
+    box-shadow: 0 4px 14px #00000066;
+}
+
+.brand {
+    text-align: left;
 }
 h1 {
   font-family: "Ballet", cursive;
   font-weight: 10;
   font-style: normal;
   font-size: 70px; 
-  margin: 0;
   text-shadow: 2px 0 rgba(0, 0, 0, 0.4);
 }
 .tagline{
-  padding-bottom: 15px;
   font-style: italic;
   letter-spacing: 1px;
-  text-shadow: 10px;
+
 }
 nav {
     background-color: rgb(61, 0, 77);
@@ -54,39 +70,45 @@ nav a:hover {
 
 h2 {
     color: #2b1d14;
-    text-decoration: underline 1px solid rgb(115, 46, 19);
+    text-decoration: underline 1px solid #732e13;
     text-underline-offset: 10px;
     text-align: center;
     padding: 50px;
 }
 
-.book-details, .info-card, .contact-form{
+.book-details, .info-card, .contact-form, .care{
     background-color:#FFEDD7;
     padding: 15px;
     margin: 20px;
     border-radius: 25px;
     box-shadow: 0 8px 20px #2b1d1440;
-    display: flex;          /* puts the image and the text side by side */
+    /* display: flex;          puts the image and the text side by side */
+    /* gap: 25px;
+    align-items: flex-start; */
+}
+
+.book-details, .info-card, .menu-item {
+    display: flex;
     gap: 25px;
     align-items: flex-start;
 }
-
-.book-details img{
+.book-details img, .menu-item img{
     width: 220px;
     height: 300px;
-    object-fit: cover;      /* keeps the picture from stretching */
+    object-fit: cover;      /*keeps the picture from stretching*/
     border-radius: 15px;
     background-color: #e0c9a6;
     flex-shrink: 0;
 }
 
-.book-text{
+.book-text, .menu-text{
     flex: 1;
 }
 
-.book-details p{
+.book-details p, .taste{
   color: #5a5a5a;
   margin-top: 6px;
+  /* font-style: italic; */
 }
 .book-details p strong{
   color: black;
@@ -101,29 +123,29 @@ button{
 }
 #clearFilters{
     background-color: transparent;
-    color: rgb(61, 0, 77);
-    border: 1px solid rgb(61, 0, 77);
+    color: #3d004d;
+    border: 1px solid #3d004d;
 }
-.add-btn{
+.add-btn {
     margin-top: 12px;
-    background-color: rgb(61, 0, 77);
+    background-color: #3d004d;
     color: #f1d7b5;
     border: none;
 }
 .add-btn:hover,
 .pay-btn:hover{
-    background-color: rgb(110, 0, 110);
+    background-color: #6e006e;
     color: gold;
 }
 .more-btn{
     display: block;
+    width: fit-content;
     margin: 25px auto;
-    background-color: rgb(61, 0, 77);
+    background-color: #3d004d;
     color: gold;
+    border-radius: 20px;
     padding: 10px 30px;
-}
-.more-btn:hover{
-    background-color: rgb(110, 0, 110);
+    text-decoration: none;
 }
 
 .menu-item{
@@ -148,14 +170,7 @@ button{
     background-color: #e0c9a6;
     flex-shrink: 0;
 }
-.menu-text{
-    flex: 1;
-}
-.taste{
-    color: #5a5a5a;
-    font-style: italic;
-    margin-top: 6px;
-}
+
 .menu-price{
     margin-top: 10px;
     font-weight: bold;
