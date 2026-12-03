@@ -117,7 +117,6 @@ h2 {
 button{
     font-family: inherit;
     font-size: 15px;
-    cursor: pointer;
     border-radius: 20px;
     padding: 8px 18px;
 }
@@ -127,25 +126,26 @@ button{
     border: 1px solid #3d004d;
 }
 .add-btn {
+    display: block;
+    width: fit-content;
     margin-top: 12px;
     background-color: #3d004d;
     color: #f1d7b5;
     border: none;
-}
-.add-btn:hover,
-.pay-btn:hover{
-    background-color: #6e006e;
-    color: gold;
-}
-.more-btn{
-    display: block;
-    width: fit-content;
-    margin: 25px auto;
-    background-color: #3d004d;
-    color: gold;
     border-radius: 20px;
     padding: 10px 30px;
     text-decoration: none;
+    font-family: inherit;
+    font-size: 15px;
+}
+.center-btn:hover, #sendbtn:hover {
+    background-color: #6e006e;
+    color: gold;
+    cursor: pointer;
+}
+
+.center-btn { 
+    margin: 25px auto;
 }
 
 .menu-item{
@@ -198,6 +198,47 @@ button{
   text-align: center;
 }
 
+.event-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+}
+
+.event-link .care {
+    flex: 1;
+    width: 100%;
+    position: relative;
+    overflow: visible;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+.event-link:hover .care {
+    transform: translateY(-5px);
+    box-shadow: 0.12px 24px #2b1d1460;
+}
+
+
+.heart {
+    position: absolute;
+    bottom: -20px;
+    color: #9e2a4b;
+    animation: riseUp 3.5s linear forwards;
+}
+
+@keyframes riseUp {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.5;
+    }
+    100% {
+        transform: translateY(-300px);
+        opacity: 0;
+    }
+}
+
 .contact-grid { 
   display: grid; 
   grid-template-columns: 1fr 1.3fr; 
@@ -226,30 +267,6 @@ button{
    margin: 0.4rem 0 0; 
    min-height: 1.2em; 
    font-size: 0.9rem; }
-
-#cartList{
-    list-style: none;
-    color: #5a5a5a;
-}
-#cartList li{
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    padding: 8px 0;
-    border-bottom: 1px solid #d8bf9a;
-}
-#cartList button{
-    background: none;
-    border: none;
-    color: rgb(110, 0, 110);
-    text-decoration: underline;
-    padding: 0 5px;
-}
-.total{
-    font-size: 20px;
-    text-align: right;
-    margin-bottom: 15px;
-}
 
 .info-card{
     display: flex;
