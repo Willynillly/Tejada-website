@@ -28,38 +28,38 @@
     <div class="contact-grid">
         <p>For general inquires send a message here.</p>
         <form id="contactForm" class="contact-form">
-            <label>
-                Name: <input type="text" id="cName" name="from_name" required>
+            <label for="name">
+                Name: <input type="text" id="cName" name="from_name" placeholder="Enter Name" required>
             </label>
 
-            <label>
-                Email: <input type="email" id="cEmail">
+            <label for="email">
+                Email: <input type="email" id="cEmail" name="from_email" placeholder="Enter Email" required>
             </label>
-                <p>I'm writing about: </p> 
+                <p>Enquiry: </p> 
                 <select id="cType" name="topic">
                     <option value="General inquiry">General inquiry</option>
                     <option value="Book sourcing request">Book sourcing request</option>
                     <option value="Trade-in or donation">Trade-in or donation</option>
                 </select>
             <label>
-            <p>Message</p>
-                <textarea id="cMsg" name="message" rows="5" required></textarea>
+            <p>Message:</p>
+                <textarea id="cMsg" name="message" rows="5" placeholder="Enter Message" required></textarea>
             </label>
             <button type="submit" id="sendbtn" class="add-btn">Send Message</button>
             <p id="formstatus" class="formstatus"></p>
         </form>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+        <script src="../js/message.js"></script>
     </div>
 
     <footer class="footer">
             <h2>Contact Us</h2>
             <div class="contact-info">
                 <p><strong>Phone:</strong> 0965-4481-133</p>
-                <a href="message.html" target="_blank"><strong>Email:</strong> antiquarianbookstore@gmail.com</a>
+                <a href="message.html" target="_blank"><strong>Email:</strong> antiquarianb@gmail.com</a>
                 <p><strong>Address:</strong> 277 Whitechapel Road, London, NW1 6XE</p>
                 <p class="dif">2026 Antiquarian Bookstore</p>
             </div>
     </footer>
-    </main>
-    <script src="js/hearts.js"></script>
 </body>
 </html>

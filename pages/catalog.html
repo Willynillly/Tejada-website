@@ -6,8 +6,8 @@
     <title>Antiquarian Bookstore</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Mea+Culpa&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Style+Script&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Mea+Culpa&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Style+Script&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="top">
@@ -22,26 +22,32 @@
         <a href="../index.html">HOME</a>
         <a href="catalog.html">CATALOG</a>
         <a href="menu.html">MENU</a>
-        <a href="hub.html">MYSTERY HUB</a>
+        <a href="hub.html">EVENTS & MYSTERY</a>
     </nav>
 
-    <section>
-        <h2 class="cat">Book Catalog</h2>
+    <main class="page">
+        <h2>Book Catalog</h2>
+        <div class="search">
+            <label for="search">
+                <input type="search" id="catsearch" name="search" placeholder="Search Title or Author" required>
+            </label>
+            <p id="searchcount" class="search-count"></p>
+        </div>
+        <section>
             <div class="book-details">
-                <img src="The Old Curiosity Shop and Hard Times\old1.webp" alt="The old Curiosity Shop and Hard Times">
+                <img src="../images/old2.webp" alt="The old Curiosity Shop and Hard Times">
                 <div class="book-text">
                     <h3>The Old Curiosity Shop & Hard Times (c. 1890)</h3>
                     <p><strong>Author:</strong> Charles Dickens</p>
                     <p><strong>Content Overview:</strong> <em>The Old Curiosity Shop</em> follows young Nell Trent and her grandfather in their tragic flight through industrial England, while <em>Hard Times</em> delivers a sharp critique of Utilitarianism and industrial labor in Coketown.</p>
                     <p><strong>Condition Grade:</strong> Good (Solid text block, minor rubbing along the leather spine)</p>
                     <p><strong>Price:</strong>₱3,600.00</p>
-                    <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="The Old Curiosity Shop & Hard Times" data-price="3600">Add to Cart</button>
+                    <button class="add-btn" data-name="The Old Curiosity Shop & Hard Times" data-price="3600">Available for Purchase</button>
                 </div>
             </div>
 
             <div class="book-details">
-                <img src="images/browning.jpg" alt="Poetical Works of Robert Browning">
+                <img src="../images/browning.jpg" alt="Poetical Works of Robert Browning">
                 <div class="book-text">
                     <h3>Poetical Works of Robert Browning (1895 Edition)</h3>
                     <p><strong>Author:</strong> Robert Browning</p>
@@ -49,12 +55,12 @@
                     <p><strong>Condition Grade:</strong> Good (Pocket-sized Victorian volume published in London)</p>
                     <p><strong>Price:</strong> ₱1,282.00</p>
                     <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="Poetical Works of Robert Browning" data-price="1282">Add to Cart</button>
+                    <button class="add-btn" data-name="Poetical Works of Robert Browning" data-price="1282">Available for Purchase</button>
                 </div>
             </div>
 
             <div class="book-details">
-                <img src="images/pride-and-prejudice.jpg" alt="Pride and Prejudice">
+                <img src="../images/pride.jpg" alt="Pride and Prejudice">
                 <div class="book-text">
                     <h3>Pride and Prejudice (Regency Edition, 1813)</h3>
                     <p><strong>Author:</strong> Jane Austen</p>
@@ -62,85 +68,92 @@
                     <p><strong>Condition Grade:</strong> Very Good (Restored calfskin spine, clean internal pages)</p>
                     <p><strong>Price:</strong> ₱4,200.00</p>
                     <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="Pride and Prejudice" data-price="4200">Add to Cart</button>
+                    <button class="add-btn" data-name="Pride and Prejudice" data-price="4200">Available for Purchase</button>
                 </div>
             </div>
 
             <div class="book-details">
-                <img src="images/jane-eyre.jpg" alt="Jane Eyre">
+                <img src="../images/jane.jpeg" alt="Jane Eyre">
                 <div class="book-text">
                     <h3>Jane Eyre (First Edition Print, 1847)</h3>
                     <p><strong>Author:</strong> Charlotte Brontë</p>
                     <p><strong>Content Overview:</strong> The intense narrative of orphaned governess Jane Eyre, who overcomes a harsh upbringing at Lowood School and falls deeply in love with Mr. Rochester at Thornfield Hall.</p>
                     <p><strong>Condition Grade:</strong> Good (Moderate shelf wear, secure text block)</p>
                     <p><strong>Price:</strong> ₱8,500.00</p>
-                    <p><strong>Status:</strong> Currently Borrowed (On-site reading reserve)</p>
+                    <button class="add-btn" data-name="Wuthering Heights" data-price="6800"> Currently Borrowed (On-site reading reserve)</button>        
                 </div>
+            </div>
 
             <div class="book-details">
-                <img src="images/wuthering_heights.jpg" alt="Wuthering Heights">
+                <img src="../images/wuthering_heights.jpg" alt="Wuthering Heights">
                 <div class="book-text">
                     <h3>Wuthering Heights (Victorian Printing, 1847)</h3>
                     <p><strong>Author:</strong> Emily Brontë</p>
                     <p><strong>Content Overview:</strong> A dark, haunting masterpiece documenting the all-consuming and vengeful passion between Heathcliff and Catherine Earnshaw across the Yorkshire moors.</p>
                     <p><strong>Condition Grade:</strong> Fair (Aged leather with authentic period foxing)</p>
                     <p><strong>Price:</strong> ₱6,800.00</p>
-                    <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="Wuthering Heights" data-price="6800">Add to Cart</button>
+                    <button class="add-btn" data-name="Wuthering Heights" data-price="6800">Available for Purchase</button>
                 </div>
             </div>
 
             <div class="book-details">
-                <img src="images/monte-cristo.jpg" alt="The Count of Monte Cristo">
+                <img src="../images/count.jpg" alt="The Count of Monte Cristo">
                 <div class="book-text">
                     <h3>The Count of Monte Cristo (1846 French Edition)</h3>
                     <p><strong>Author:</strong> Alexandre Dumas</p>
                     <p><strong>Content Overview:</strong> An epic tale of wrongful imprisonment, escape, hidden treasure, and elaborate revenge set against the backdrop of post-Napoleonic France.</p>
                     <p><strong>Condition Grade:</strong> Very Good (Embossed half-leather with marbled boards)</p>
                     <p><strong>Price:</strong> ₱14,500.00</p>
-                    <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="The Count of Monte Cristo" data-price="14500">Add to Cart</button>
+                    <button class="add-btn" data-name="The Count of Monte Cristo" data-price="14500">Available for Purchase</button>
                 </div>
             </div>
 
             <div class="book-details">
-                <img src="images/great-expectations.jpg" alt="Great Expectations">
+                <img src="../images/great_expectations.webp" alt="Great Expectations">
                 <div class="book-text">
                     <h3>Great Expectations (Victorian Printing, 1861)</h3>
                     <p><strong>Author:</strong> Charles Dickens</p>
                     <p><strong>Content Overview:</strong> The orphan Pip rises from a humble village life to London society, learning hard lessons about wealth, class, and loyalty.</p>
                     <p><strong>Condition Grade:</strong> Good (Cloth boards with light bumping at the corners)</p>
                     <p><strong>Price:</strong> ₱5,400.00</p>
-                    <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="Great Expectations" data-price="5400">Add to Cart</button>
+                    <button class="add-btn" data-name="Great Expectations" data-price="5400">Available for Purchase</button>
                 </div>
             </div>
 
             <div class="book-details">
-                <img src="images/dracula.jpg" alt="Dracula">
+                <img src="../images/dracula.jpg" alt="Dracula">
                 <div class="book-text">
                     <h3>Dracula (Late Victorian Reprint)</h3>
                     <p><strong>Author:</strong> Bram Stoker</p>
                     <p><strong>Content Overview:</strong> Told through letters and diary entries, a band of allies pursues the mysterious Count Dracula from Transylvania to England.</p>
                     <p><strong>Condition Grade:</strong> Fair (Faded spine lettering, tanned pages)</p>
                     <p><strong>Price:</strong> ₱7,900.00</p>
-                    <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="Dracula" data-price="7900">Add to Cart</button>
+                    <button class="add-btn" data-name="Dracula" data-price="7900">Available for Purchase</button>
                 </div>
             </div>
 
             <div class="book-details">
-                <img src="images/sherlock-holmes.jpg" alt="The Adventures of Sherlock Holmes">
+                <img src="../images/sherlock.jpg" alt="The Adventures of Sherlock Holmes">
                 <div class="book-text">
                     <h3>The Adventures of Sherlock Holmes (c. 1905)</h3>
                     <p><strong>Author:</strong> Arthur Conan Doyle</p>
                     <p><strong>Content Overview:</strong> A collection of twelve short cases in which the detective Sherlock Holmes and Dr. Watson solve puzzling crimes across Victorian London.</p>
                     <p><strong>Condition Grade:</strong> Very Good (Bright gilt lettering, firm binding)</p>
                     <p><strong>Price:</strong> ₱6,200.00</p>
-                    <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="The Adventures of Sherlock Holmes" data-price="6200">Add to Cart</button>
+                    <button class="add-btn" data-name="The Adventures of Sherlock Holmes" data-price="6200">Available for Purchase</button>
                 </div>
             </div>
     </section>
+    </main>
+    <script src="../js/search.js"></script>
 </body>
+<footer class="footer">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p><strong>Phone:</strong> 0965-4481-133</p>
+            <a href="message.html" target="_blank"><strong>Email:</strong> antiquarianb@gmail.com</a>
+            <p><strong>Address:</strong> 277 Whitechapel Road, London, NW1 6XE</p>
+            <p class="dif">2026 Antiquarian Bookstore</p>
+        </div>
+</footer>
 </html>
