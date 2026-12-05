@@ -45,7 +45,7 @@ h1 {
   letter-spacing: 1px;
 
 }
-nav {
+nav{
     background-color: rgb(61, 0, 77);
     gap: 50px;
     font-style: normal;
@@ -58,17 +58,17 @@ nav {
     align-items: center;
     padding: 20px;
 }
-nav a {
+nav a, footer a {
     color: #f1d7b5;
     text-decoration: none;
 
 }
-nav a:hover {
+nav a:hover , footer a:hover{
     color: gold;
     padding-bottom: 5px;
 }
 
-h2 {
+h2:not(footer h2) {
     color: #2b1d14;
     text-decoration: underline 1px solid #732e13;
     text-underline-offset: 10px;
@@ -239,24 +239,34 @@ button{
     }
 }
 
-.contact-grid { 
-  display: grid; 
-  grid-template-columns: 1fr 1.3fr; 
-  gap: 1.6rem; margin-top: 1.4rem; 
+.footer { 
+    display: grid;
+    grid-template-columns: repeat(4, minmax(1fr));
+    align-items: center;
+    background-color: #3d004d;
+    color: #f1d7b5;
+    gap: 14px 40px;
+    padding: 20px 32px;
+    text-align: center;
 }
-.contact-info { 
-  background: var(--paper); 
-  border: 1px solid var(--parchment-dark); 
-  border-radius: var(--radius); 
-  padding: 1.2rem; 
+
+footer h2 {
+    color: #f1d7b5;
+    text-decoration: underline 1px solid gold;
+    text-underline-offset: 8px;
+    text-align: center;
+    padding: 20px;
 }
-.contact-info p { 
-  margin: 0 0 0.7rem; }
+
+.contact-grid > p{
+    padding: 20px;
+    text-align: center; 
+}
 
 .contact-form {
   display: grid;
   gap: 0.8rem;
-  padding: 1.2rem;
+  padding: 20px;
 }
 
 .contact-form .btn { 

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antiquarian Bookstore</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Mea+Culpa&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Style+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top">
+        <img src="../images/Antequarian_bookstore.png" alt="Antiquarian Bookstore Cafe logo" class="logo">
+        <div class="brand">
+            <h1>Antiquarian Bookstore</h1>
+            <p class="tagline">Where coffee and antique meets</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <a href="../index.html">HOME</a>
+        <a href="catalog.html">CATALOG</a>
+        <a href="menu.html">MENU</a>
+        <a href="hub.html">MYSTERY HUB</a>
+    </nav>
+
+    <div class="contact-grid">
+        <p>For general inquires send a message here.</p>
+        <form id="contactForm" class="contact-form">
+            <label>
+                Name: <input type="text" id="cName" name="from_name" required>
+            </label>
+
+            <label>
+                Email: <input type="email" id="cEmail">
+            </label>
+                <p>I'm writing about: </p> 
+                <select id="cType" name="topic">
+                    <option value="General inquiry">General inquiry</option>
+                    <option value="Book sourcing request">Book sourcing request</option>
+                    <option value="Trade-in or donation">Trade-in or donation</option>
+                </select>
+            <label>
+            <p>Message</p>
+                <textarea id="cMsg" name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" id="sendbtn" class="add-btn">Send Message</button>
+            <p id="formstatus" class="formstatus"></p>
+        </form>
+    </div>
+
+    <footer class="footer">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p><strong>Phone:</strong> 0965-4481-133</p>
+                <a href="message.html" target="_blank"><strong>Email:</strong> antiquarianbookstore@gmail.com</a>
+                <p><strong>Address:</strong> 277 Whitechapel Road, London, NW1 6XE</p>
+                <p class="dif">2026 Antiquarian Bookstore</p>
+            </div>
+    </footer>
+    </main>
+    <script src="js/hearts.js"></script>
+</body>
+</html>
