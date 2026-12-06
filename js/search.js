@@ -1,5 +1,5 @@
 const searchInput = document.getElementById("catsearch");
-const searchCount = document.getElementById("searchCount");
+const searchCount = document.getElementById("searchcount");
 const bookCards = document.querySelectorAll(".book-details");
 
 function filterCatalog() {

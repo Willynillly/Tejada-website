@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Antiquarian Bookstore</title>
+    <title>Book Catalogs</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,19 +18,17 @@
         </div>
     </header>
 
-    <nav class="nav">
+    <nav>
         <a href="../index.html">HOME</a>
         <a href="catalog.html">CATALOG</a>
         <a href="menu.html">MENU</a>
-        <a href="hub.html">EVENTS & MYSTERY</a>
+        <a href="events_mystery.html">EVENTS & MYSTERY</a>
     </nav>
 
     <main class="page">
         <h2>Book Catalog</h2>
         <div class="search">
-            <label for="search">
-                <input type="search" id="catsearch" name="search" placeholder="Search Title or Author" required>
-            </label>
+            <input type="search" id="catsearch" name="search" placeholder="Search Title or Author" required>
             <p id="searchcount" class="search-count"></p>
         </div>
         <section>
@@ -42,7 +40,7 @@
                     <p><strong>Content Overview:</strong> <em>The Old Curiosity Shop</em> follows young Nell Trent and her grandfather in their tragic flight through industrial England, while <em>Hard Times</em> delivers a sharp critique of Utilitarianism and industrial labor in Coketown.</p>
                     <p><strong>Condition Grade:</strong> Good (Solid text block, minor rubbing along the leather spine)</p>
                     <p><strong>Price:</strong>₱3,600.00</p>
-                    <button class="add-btn" data-name="The Old Curiosity Shop & Hard Times" data-price="3600">Available for Purchase</button>
+                    <button class="add-btn">Available for Purchase</button>
                 </div>
             </div>
 
@@ -55,7 +53,7 @@
                     <p><strong>Condition Grade:</strong> Good (Pocket-sized Victorian volume published in London)</p>
                     <p><strong>Price:</strong> ₱1,282.00</p>
                     <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="Poetical Works of Robert Browning" data-price="1282">Available for Purchase</button>
+                    <button class="add-btn">Available for Purchase</button>
                 </div>
             </div>
 
@@ -68,7 +66,7 @@
                     <p><strong>Condition Grade:</strong> Very Good (Restored calfskin spine, clean internal pages)</p>
                     <p><strong>Price:</strong> ₱4,200.00</p>
                     <p><strong>Status:</strong> Available for Purchase</p>
-                    <button class="add-btn" data-name="Pride and Prejudice" data-price="4200">Available for Purchase</button>
+                    <button class="add-btn">Available for Purchase</button>
                 </div>
             </div>
 
@@ -80,7 +78,7 @@
                     <p><strong>Content Overview:</strong> The intense narrative of orphaned governess Jane Eyre, who overcomes a harsh upbringing at Lowood School and falls deeply in love with Mr. Rochester at Thornfield Hall.</p>
                     <p><strong>Condition Grade:</strong> Good (Moderate shelf wear, secure text block)</p>
                     <p><strong>Price:</strong> ₱8,500.00</p>
-                    <button class="add-btn" data-name="Wuthering Heights" data-price="6800"> Currently Borrowed (On-site reading reserve)</button>        
+                    <button class="add-btn"> Currently Borrowed (On-site reading reserve)</button>        
                 </div>
             </div>
 
@@ -92,7 +90,7 @@
                     <p><strong>Content Overview:</strong> A dark, haunting masterpiece documenting the all-consuming and vengeful passion between Heathcliff and Catherine Earnshaw across the Yorkshire moors.</p>
                     <p><strong>Condition Grade:</strong> Fair (Aged leather with authentic period foxing)</p>
                     <p><strong>Price:</strong> ₱6,800.00</p>
-                    <button class="add-btn" data-name="Wuthering Heights" data-price="6800">Available for Purchase</button>
+                    <button class="add-btn">Available for Purchase</button>
                 </div>
             </div>
 
@@ -104,7 +102,7 @@
                     <p><strong>Content Overview:</strong> An epic tale of wrongful imprisonment, escape, hidden treasure, and elaborate revenge set against the backdrop of post-Napoleonic France.</p>
                     <p><strong>Condition Grade:</strong> Very Good (Embossed half-leather with marbled boards)</p>
                     <p><strong>Price:</strong> ₱14,500.00</p>
-                    <button class="add-btn" data-name="The Count of Monte Cristo" data-price="14500">Available for Purchase</button>
+                    <button class="add-btn">Available for Purchase</button>
                 </div>
             </div>
 
@@ -116,7 +114,7 @@
                     <p><strong>Content Overview:</strong> The orphan Pip rises from a humble village life to London society, learning hard lessons about wealth, class, and loyalty.</p>
                     <p><strong>Condition Grade:</strong> Good (Cloth boards with light bumping at the corners)</p>
                     <p><strong>Price:</strong> ₱5,400.00</p>
-                    <button class="add-btn" data-name="Great Expectations" data-price="5400">Available for Purchase</button>
+                    <button class="add-btn">Available for Purchase</button>
                 </div>
             </div>
 
@@ -128,7 +126,7 @@
                     <p><strong>Content Overview:</strong> Told through letters and diary entries, a band of allies pursues the mysterious Count Dracula from Transylvania to England.</p>
                     <p><strong>Condition Grade:</strong> Fair (Faded spine lettering, tanned pages)</p>
                     <p><strong>Price:</strong> ₱7,900.00</p>
-                    <button class="add-btn" data-name="Dracula" data-price="7900">Available for Purchase</button>
+                    <button class="add-btn">Available for Purchase</button>
                 </div>
             </div>
 
@@ -140,20 +138,18 @@
                     <p><strong>Content Overview:</strong> A collection of twelve short cases in which the detective Sherlock Holmes and Dr. Watson solve puzzling crimes across Victorian London.</p>
                     <p><strong>Condition Grade:</strong> Very Good (Bright gilt lettering, firm binding)</p>
                     <p><strong>Price:</strong> ₱6,200.00</p>
-                    <button class="add-btn" data-name="The Adventures of Sherlock Holmes" data-price="6200">Available for Purchase</button>
+                    <button class="add-btn">Available for Purchase</button>
                 </div>
             </div>
     </section>
     </main>
     <script src="../js/search.js"></script>
-</body>
-<footer class="footer">
+    <footer class="footer" id="Contact">
         <h2>Contact Us</h2>
-        <div class="contact-info">
             <p><strong>Phone:</strong> 0965-4481-133</p>
-            <a href="message.html" target="_blank"><strong>Email:</strong> antiquarianb@gmail.com</a>
+            <a href="pages/message.html" target="_blank"><strong>Email:</strong> antiquarianb@gmail.com</a>
             <p><strong>Address:</strong> 277 Whitechapel Road, London, NW1 6XE</p>
             <p class="dif">2026 Antiquarian Bookstore</p>
-        </div>
-</footer>
+    </footer>
+</body>
 </html>

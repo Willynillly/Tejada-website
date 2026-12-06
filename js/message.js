@@ -1,32 +1,39 @@
-message·JS
-const EMAILJS_PUBLIC_KEY = "0oRPaq-bRYBX4alkH";
-const EMAILJS_SERVICE_ID = "service_gqk66xe";
-const EMAILJS_TEMPLATE_ID = "template_8cagnep";
+const eventForm = document.getElementById("contactForm");
+const eventStatus = document.getElementById("formstatus");
+const eventSendBtn = document.getElementById("sendbtn");
  
-const contactForm = document.getElementById("contactForm");
-const formStatus = document.getElementById("formstatus");
-const sendBtn = document.getElementById("sendbtn");
- 
-if (contactForm) {
-    emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
- 
-    contactForm.addEventListener("submit", function (event) {
+if (eventForm) {
+    emailjs.init({publicKey: "0oRPaq-bRYBX4alkH"});
+
+    eventForm.addEventListener("submit", function(event) {
         event.preventDefault();
- 
-        sendBtn.disabled = true;
-        formStatus.textContent = "Sending your message...";
- 
-        emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, contactForm)
-            .then(function () {
-                formStatus.textContent = "Message sent! We'll reply by email soon.";
-                contactForm.reset();
-            })
-            .catch(function (error) {
-                console.error("EmailJS error:", error);
-                formStatus.textContent = "Sorry, the message could not be sent. Please try again.";
-            })
-            .finally(function () {
-                sendBtn.disabled = false;
-            });
-    });
+
+        eventSendBtn.disabled = true;
+        eventStatus.textContent = "Sending Your Registration";
+
+        const data = new FormData(eventForm);
+
+
+
+    const params = {
+        from_name: data.get("from_name"),
+        from_email: data.get("from_email"),
+        topic: data.get("topic"),
+        message:
+               (data.get("message") || ("none"))
+    };
+
+    emailjs.send("service_gqk66xe", "template_8cagnep", params)
+        .then(function () {
+            eventStatus.textContent = "We Have Received Your Message.";
+            eventForm.reset();
+        })
+        .catch(function (error) {
+            console.error("EmailJS error:", error);
+            eventStatus.textContent = "Sorry, your message was not sent. Please try again.";
+        })
+        .finally(function () {
+            eventSendBtn.disabled = false;
+        });
+});
 }

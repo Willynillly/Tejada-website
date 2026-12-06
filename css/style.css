@@ -68,13 +68,14 @@ nav a:hover , footer a:hover{
     padding-bottom: 5px;
 }
 
-h2:not(footer h2) {
+h2:not(footer h2){
     color: #2b1d14;
     text-decoration: underline 1px solid #732e13;
     text-underline-offset: 10px;
     text-align: center;
     padding: 50px;
 }
+
 
 .page {
     text-align: center;
@@ -83,14 +84,14 @@ h2:not(footer h2) {
     padding: 0 10px;
 }
 
-.catalog {
+/* .catalog {
     max-width: 600px;
     margin: 20px auto 10px;
     padding: 0 20px;
     text-align: center;
-}
+} */
 
-#catsearch {
+#catsearch, .field {
     width: 100%;
     padding: 12px 18px;
     font-family: inherit;
@@ -102,7 +103,7 @@ h2:not(footer h2) {
     box-shadow: 0 4px 12px #2b1d1426;
 }
 
-#catalogSearch:focus {
+#catsearch:focus {
     outline: 2px solid #3d004d;
     border-color: #3d004d;
 }
@@ -114,7 +115,7 @@ h2:not(footer h2) {
     color: #5a5a5a;
 }
 
-.book-details, .info-card, .contact-form, .care{
+.book-details, .care{
     background-color:#FFEDD7;
     padding: 15px;
     margin: 20px;
@@ -125,7 +126,7 @@ h2:not(footer h2) {
     align-items: flex-start; */
 }
 
-.book-details, .info-card, .menu-item {
+.book-details, .menu-item {
     display: flex;
     gap: 25px;
     align-items: flex-start;
@@ -152,12 +153,12 @@ h2:not(footer h2) {
     color: black;
 }
 
-button{
+/* button{
     font-family: inherit;
     font-size: 15px;
     border-radius: 20px;
     padding: 8px 18px;
-}
+} */
 
 .add-btn {
     display: block;
@@ -260,39 +261,20 @@ button{
 @keyframes riseUp {
     0% {
         transform: translateY(0);
-        opacity: 0;
+        opacity: 0.5;
     }
     20% {
-        opacity: 0.5;
+        opacity: 0.7;
     }
     100% {
         transform: translateY(-300px);
-        opacity: 0;
+        opacity: 0.3;
     }
 }
 
 .care p{
     padding-top: 20px;
 }
-
-.featmonth {
-    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
-    position: relative;
-    z-index: 1;
-}
-
-ul {
-    text-align: left;
-    padding-left: 25px;
-}
-.featmonth:hover {
-    transform: scale(2); /* makes the box ~6% bigger on hover */
-    box-shadow: 0 14px 28px #2b1d1466;
-    background-color: #fff4e4;
-    z-index: 5; /* stays above neighboring cards while scaling */
-}
-
-
 
 .footer { 
     display: block;
@@ -314,44 +296,15 @@ footer h2 {
     padding: 20px;
 }
 
-.contact-grid > p{
+.contact-grid h2 {
     padding: 20px;
     text-align: center; 
 }
 
 .contact-form {
     display: grid;
-    gap: 0.8rem;
+    gap: 20px;
     padding: 20px;
-}
-
-.contact-form .btn { 
-  justify-self: start; 
-}
-
-.contact-form #cMsg{
-    width: 100%;
-    box-sizing: border-box;
-    resize: vertical;
-}
-
-.form-status {
-    margin: 0.4rem 0 0; 
-    min-height: 1.2em; 
-    font-size: 0.9rem; }
-
-.info-card{
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    align-items: flex-start
-}
-.info-card label{
-    display: block;
-    margin-top: 12px;
-}
-.info-card input[type="radio"], [type="text"]{
-    margin-right: 6px;
 }
 
 

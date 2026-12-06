@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Form</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Mea+Culpa&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Style+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top">
+        <img src="../images/Antequarian_bookstore.png" alt="Antiquarian Bookstore Cafe logo" class="logo">
+        <div class="brand">
+            <h1>Antiquarian Bookstore</h1>
+            <p class="tagline">Where coffee and antique meets</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="../index.html">HOME</a>
+        <a href="catalog.html">CATALOG</a>
+        <a href="menu.html">MENU</a>
+        <a href="events_mystery.html">EVENTS & MYSTERY</a>
+    </nav>
+
+    <main class="page">
+        <div class="contact-grid">
+            <h2>Registration for Valentines Event</h2>
+            <p>Fill out the details below and we will set you up anonymously.</p>
+
+            <form id="eventForm" class="contact-form">
+                <div class="form-group">
+                    <label for="readerName">Display Name / Alias:</label>
+                    <input type="text" id="readerName" name="from_name" class="field" placeholder="Enter name or alias" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="readerEmail">Email:</label>
+                    <input type="email" id="readerEmail" name="from_email" class="field" placeholder="you@example.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="favorite_genre">Favorite Genre or Book:</label>
+                    <input type="text" id="favorite_genre" class="field" name="favoriteGenre" placeholder="e.g., Mystery, Classics, Gothic">
+                </div>
+               
+                <div class="form-group">
+                    <label for="notes">Describe Yourself and Your Reading Partner:</label>
+                    <textarea id="notes" name="message" rows="4" class="field" placeholder="What kind of reading partner are you looking for?"></textarea>
+                </div>
+                
+                <button type="submit" id="sendbtn" class="add-btn">Submit Registration</button>
+            </form>
+            <p id="formStatus"></p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>  
+    <script src="../js/form.js"></script>
+    <footer class="footer">
+        <h2>Contact Us</h2>
+            <p><strong>Phone:</strong> 0965-4481-133</p>
+            <a href="pages/message.html" target="_blank"><strong>Email:</strong> antiquarianb@gmail.com</a>
+            <p><strong>Address:</strong> 277 Whitechapel Road, London, NW1 6XE</p>
+            <p class="dif">2026 Antiquarian Bookstore</p>
+    </footer>
+</body>
+
+</html>
