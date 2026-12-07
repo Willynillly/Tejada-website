@@ -18,10 +18,9 @@ if (eventForm) {
     const params = {
         from_name: data.get("from_name"),
         from_email: data.get("from_email"),
-        topic: "Valentine's reading partner registration",
+        favoriteGenre: data.get("favoriteGenre"),
         message:
-            "Favorite genre or book: " + (data.get("favoriteGenre") || "(not given)") +
-            "\n\nReading notes: " + (data.get("message") || "(none)")
+            (data.get("message") || "(none)")
     };
 
     emailjs.send("service_gqk66xe", "template_f7ieflq", params)
