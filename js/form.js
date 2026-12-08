@@ -16,6 +16,7 @@ if (eventForm) {
 
 
     const params = {
+        topic: "Valentine's reading partner registration",
         from_name: data.get("from_name"),
         from_email: data.get("from_email"),
         favoriteGenre: data.get("favoriteGenre"),
