@@ -68,6 +68,7 @@ nav a:hover , footer a:hover{
     padding-bottom: 5px;
 }
 
+
 h2:not(footer h2){
     color: #2b1d14;
     text-decoration: underline 1px solid #732e13;
@@ -218,16 +219,6 @@ h2:not(footer h2){
     margin: 20px 0;
 }
 
-#Catalog .box {
-    grid-template-columns: repeat(2, 1fr);
-}
-
-@media(max-width:1200px) {
-    #Catalog .box {
-        grid-template-columns: 1fr;
-    }
-}
-
 .event-link {
     text-decoration: none;
     color: inherit;
@@ -252,20 +243,6 @@ h2:not(footer h2){
     bottom: -20px;
     color: #9e2a4b;
     animation: riseUp 3.5s linear forwards;
-}
-
-@keyframes riseUp {
-    0% {
-        transform: translateY(0);
-        opacity: 0.5;
-    }
-    20% {
-        opacity: 0.7;
-    }
-    100% {
-        transform: translateY(-300px);
-        opacity: 0.3;
-    }
 }
 
 .care p{
@@ -320,6 +297,106 @@ textarea.field {
     text-align: start;
 }
 
+@keyframes riseUp {
+    0% {
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+    20% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(-300px);
+        opacity: 0.3;
+    }
+}
 
+/* for events and catalog in home */
+@media(max-width:1200px) {
+    .box {
+        grid-template-columns: 1fr;
+    }
+}
 
+@media (max-width: 650px) {
+    /* for the header */
+    .top {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 12px;
+    }
+
+    .brand {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 40px;
+        line-height: 1.1;
+    }
+
+    .tagline {
+        font-size: 14px;
+    }
+
+    nav {
+        gap: 12px 18px;
+        padding: 12px 10px;
+        font-size: 14px;
+    }
+
+/*drops Book details underneath the picture */
+
+    h2:not(footer h2) {
+        padding: 30px 15px;
+        font-size: 24px;
+    }
+
+    .book-details {
+        flex-direction: column;
+        align-items: center;
+        margin: 15px 8px;
+        gap: 15px;
+    }
+
+    .book-details img {
+        width: 100%;
+        max-width: 240px;
+        height: auto;
+    }
+
+    .book-text {
+        width: 100%;
+    }
+
+    .add-btn {
+        width: 100%;
+        text-align: center;
+    }
+/* aligns the menu in phone vertically */
+    .menu-item,
+    .menu-item:nth-child(even) {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 25px;
+        gap: 12px;
+    }
+
+    .menu-item img {
+        width: 100%;
+        max-width: 280px;
+        height: 200px;
+    }
+
+    /* Forms*/
+    .contact-grid {
+        padding: 0 8px;
+    }
+
+    .footer {
+        font-size: 14px;
+        padding: 20px 12px;
+    }
+
+}
 
